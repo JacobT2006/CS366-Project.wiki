@@ -1,5 +1,3 @@
-## Welcome to the CS366-Project wiki!
-
 # Project Plan
 
 Project Title: Apple store resource manager and reports
