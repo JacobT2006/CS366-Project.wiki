@@ -25,3 +25,6 @@ Week 11: Begin developing user interface - all members
 Week 12:
 Week 13: Test regular functions of our application - all members
 Week 14: Cleanup and final touches - all members
+
+## Project Outline PDF
+[Checkpoint 2.pdf](https://github.com/user-attachments/files/33840540/Checkpoint.2.pdf)
