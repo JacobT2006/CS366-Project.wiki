@@ -24,5 +24,6 @@ We have not yet decided on what DBMS we will be using, but I would imagine we wi
 - Week 13: Test regular functions of our application - all members
 - Week 14: Cleanup and final touches - all members
 
-## Project Outline PDF
-[Checkpoint 2.pdf](https://github.com/user-attachments/files/33840540/Checkpoint.2.pdf)
+## Project Outline PDF's
+- [Checkpoint 2.pdf](https://github.com/user-attachments/files/33840540/Checkpoint.2.pdf)
+- [Checkpoint 3.pdf](https://github.com/user-attachments/files/35629146/Checkpoint.3.pdf)
